@@ -1,6 +1,6 @@
 # Mehedi Hasan Robiul
 
-**Sr. SEO Expert & Digital Marketer** — SEO • Facebook/Meta Ads • Content Strategy
+**SEO Expert & Digital Marketer** — SEO • Facebook/Meta Ads • Content Strategy
 
 Senior SEO Expert at **Creative IT Institute**, Dhaka, Bangladesh. I help websites grow through technical SEO, data-driven content strategy, and performance marketing.
 
