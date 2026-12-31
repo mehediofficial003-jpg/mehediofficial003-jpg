@@ -19,6 +19,14 @@ SEO Expert based in Dhaka, Bangladesh. I work on technical SEO, local SEO, and o
 
 ## Open Source
 
+Merged contributions (verified on GitHub):
+
+- [dhaneeshtb/scaleguard#67](https://github.com/dhaneeshtb/scaleguard/pull/67) — backlinks view showing every linking page of a website
+- [c4p0/OwnFonts#13](https://github.com/c4p0/OwnFonts/pull/13) — CLI names the invalid or missing option
+- [NotAFlightRisk/find-an-nhs-dentist#16](https://github.com/NotAFlightRisk/find-an-nhs-dentist/pull/16) — search matching improvement
+- [study8677/architecture-copilot#226](https://github.com/study8677/architecture-copilot/pull/226) — recognize vcpkg.json as vcpkg manifest evidence
+- [hannahro15/Musical-Match-Saga#842](https://github.com/hannahro15/Musical-Match-Saga/pull/842) — show the idle hint at the start of a level
+
 I contribute small, scoped fixes to other people's projects — SEO, accessibility, documentation and UX — and follow each maintainer's review process. Merged contributions include work in [OwnFonts](https://github.com/c4p0/OwnFonts) and [ScaleGuard](https://github.com/dhaneeshtb/scaleguard).
 
 ## Connect
