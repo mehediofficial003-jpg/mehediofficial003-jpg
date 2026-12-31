@@ -31,6 +31,10 @@ Merged contributions (verified on GitHub):
 - [roggzy/preflightsec#51](https://github.com/roggzy/preflightsec/pull/51) — recognise Shopify admin API access tokens
 - [Arismemo/Dermes#41](https://github.com/Arismemo/Dermes/pull/41) — name the roundtable dialog close button for assistive technology
 
+- [NikhByte/Findling#22](https://github.com/NikhByte/Findling/pull/22) — add a bug report form (first contributor)
+- [cryptuon/polybot#191](https://github.com/cryptuon/polybot/pull/191) — add "Works with" section to README
+- [roggzy/winreadme#34](https://github.com/roggzy/winreadme/pull/34) — recognize Setext underlined headings
+
 I contribute small, scoped fixes to other people's projects — SEO, accessibility, documentation and UX — and follow each maintainer's review process. Merged contributions include work in [OwnFonts](https://github.com/c4p0/OwnFonts) and [ScaleGuard](https://github.com/dhaneeshtb/scaleguard).
 
 ## Connect
