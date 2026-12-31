@@ -28,6 +28,8 @@ Merged contributions (verified on GitHub):
 - [hannahro15/Musical-Match-Saga#842](https://github.com/hannahro15/Musical-Match-Saga/pull/842) — show the idle hint at the start of a level
 - [matrixlolz/howtoundo#54](https://github.com/matrixlolz/howtoundo/pull/54) — color the --list output
 - [mat37dev/vigie#196](https://github.com/mat37dev/vigie/pull/196) — raise contrast of the language split chart
+- [roggzy/preflightsec#51](https://github.com/roggzy/preflightsec/pull/51) — recognise Shopify admin API access tokens
+- [Arismemo/Dermes#41](https://github.com/Arismemo/Dermes/pull/41) — name the roundtable dialog close button for assistive technology
 
 I contribute small, scoped fixes to other people's projects — SEO, accessibility, documentation and UX — and follow each maintainer's review process. Merged contributions include work in [OwnFonts](https://github.com/c4p0/OwnFonts) and [ScaleGuard](https://github.com/dhaneeshtb/scaleguard).
 
