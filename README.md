@@ -35,6 +35,9 @@ Merged contributions (verified on GitHub):
 - [cryptuon/polybot#191](https://github.com/cryptuon/polybot/pull/191) — add "Works with" section to README
 - [roggzy/winreadme#34](https://github.com/roggzy/winreadme/pull/34) — recognize Setext underlined headings
 
+- [saitarrun/LeetMap-Pro#41](https://github.com/saitarrun/LeetMap-Pro/pull/41) — escape JSON-LD script payloads on company and pattern pages
+- [saitarrun/LeetMap-Pro#42](https://github.com/saitarrun/LeetMap-Pro/pull/42) — add pull request template and code of conduct
+
 I contribute small, scoped fixes to other people's projects — SEO, accessibility, documentation and UX — and follow each maintainer's review process. Merged contributions include work in [OwnFonts](https://github.com/c4p0/OwnFonts) and [ScaleGuard](https://github.com/dhaneeshtb/scaleguard).
 
 ## Connect
