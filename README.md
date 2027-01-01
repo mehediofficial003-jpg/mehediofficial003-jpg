@@ -21,8 +21,11 @@ SEO Expert based in Dhaka, Bangladesh. I work on technical SEO, local SEO, and o
 
 Merged contributions (verified on GitHub):
 
+- [bibhupradhanofficial/LLM-Matrix-Lab#36](https://github.com/bibhupradhanofficial/LLM-Matrix-Lab/pull/36) — allow Astro asset crawling and use PNG social image
 - [dhaneeshtb/scaleguard#67](https://github.com/dhaneeshtb/scaleguard/pull/67) — backlinks view showing every linking page of a website
+- [dhaneeshtb/scaleguard#68](https://github.com/dhaneeshtb/scaleguard/pull/68) — add "Open in Search Console" button to backlinks view
 - [c4p0/OwnFonts#13](https://github.com/c4p0/OwnFonts/pull/13) — CLI names the invalid or missing option
+- [c4p0/OwnFonts#14](https://github.com/c4p0/OwnFonts/pull/14) — name unknown input/output type keys in type options
 - [NotAFlightRisk/find-an-nhs-dentist#16](https://github.com/NotAFlightRisk/find-an-nhs-dentist/pull/16) — search matching improvement
 - [study8677/architecture-copilot#226](https://github.com/study8677/architecture-copilot/pull/226) — recognize vcpkg.json as vcpkg manifest evidence
 - [hannahro15/Musical-Match-Saga#842](https://github.com/hannahro15/Musical-Match-Saga/pull/842) — show the idle hint at the start of a level
@@ -30,15 +33,16 @@ Merged contributions (verified on GitHub):
 - [mat37dev/vigie#196](https://github.com/mat37dev/vigie/pull/196) — raise contrast of the language split chart
 - [roggzy/preflightsec#51](https://github.com/roggzy/preflightsec/pull/51) — recognise Shopify admin API access tokens
 - [Arismemo/Dermes#41](https://github.com/Arismemo/Dermes/pull/41) — name the roundtable dialog close button for assistive technology
-
-- [NikhByte/Findling#22](https://github.com/NikhByte/Findling/pull/22) — add a bug report form (first contributor)
+- [NikhByte/Findling#22](https://github.com/NikhByte/Findling/pull/22) — add a bug report form (first contribution to the project)
 - [cryptuon/polybot#191](https://github.com/cryptuon/polybot/pull/191) — add "Works with" section to README
 - [roggzy/winreadme#34](https://github.com/roggzy/winreadme/pull/34) — recognize Setext underlined headings
-
 - [saitarrun/LeetMap-Pro#41](https://github.com/saitarrun/LeetMap-Pro/pull/41) — escape JSON-LD script payloads on company and pattern pages
 - [saitarrun/LeetMap-Pro#42](https://github.com/saitarrun/LeetMap-Pro/pull/42) — add pull request template and code of conduct
+- [dhawalshankar/thewittyswan#31](https://github.com/dhawalshankar/thewittyswan/pull/31) — add sitemap, robots.txt and canonical/OG tags
+- [dhawalshankar/thewittyswan#30](https://github.com/dhawalshankar/thewittyswan/pull/30) — restore mobile title font size for post h1
+- [aryamthecodebreaker/aru#942](https://github.com/aryamthecodebreaker/aru/pull/942) — refresh GitHub stats card links in README
 
-I contribute small, scoped fixes to other people's projects — SEO, accessibility, documentation and UX — and follow each maintainer's review process. Merged contributions include work in [OwnFonts](https://github.com/c4p0/OwnFonts) and [ScaleGuard](https://github.com/dhaneeshtb/scaleguard).
+I contribute small, scoped fixes to other people's projects — SEO, accessibility, documentation and CLI error messages — each one based on reading the code first.
 
 ## Connect
 
